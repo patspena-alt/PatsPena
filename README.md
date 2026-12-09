@@ -6,3 +6,6 @@ I'm a product and impact leader who builds technology and partnerships that make
 https://www.linkedin.com/in/patspena/
 # Portfolio
 https://claude.ai/artifact/Cp8QekNCR68yDaHEvBm1Xb
+# Projects
+### [Resume Creator](https://github.com/patspena-alt/Resume-creator)
+Claude skills that pick the best-fit resume for a job description, rewrite it for ATS, and build a tailored resume and cover letter. Shared as reusable templates.
